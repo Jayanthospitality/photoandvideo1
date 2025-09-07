@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Static Gallery</title>
+  <style>
+    body {margin:0;font-family:Arial, sans-serif;background:#f8f9fa;color:#333;padding:20px;}
+    h1 {text-align:center;margin-bottom:20px;}
+    .gallery {display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:15px;}
+    .card {background:#fff;border:1px solid #ddd;border-radius:8px;overflow:hidden;box-shadow:0 2px 4px rgba(0,0,0,0.1);}
+    .card img, .card video {width:100%;height:150px;object-fit:cover;display:block;}
+    .card .caption {padding:8px;font-size:14px;text-align:center;color:#555;}
+  </style>
+</head>
+<body>
+  <h1>My Photo & Video Gallery</h1>
+  <div class="gallery">
+    <!-- Pre-made empty boxes with demo images -->
+    <div class="card">
+      <img src="Picture1.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 1</div>
+    </div>
+    <div class="card">
+      <img src="coverimage.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 2</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 3</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 4</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 5</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 6</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 7</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 8</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 9</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 10</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 11</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 12</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 13</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 14</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 15</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 16</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 17</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 18</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 19</div>
+    </div>
+    <div class="card">
+      <img src="demophoto.jpg" alt="Placeholder">
+      <div class="caption">Photo/Video 20</div>
+    </div>
+  </div>
+
+  <p style="margin-top:20px;text-align:center;color:#777;font-size:14px;">Replace <b>demophoto.jpg</b> with your actual photo or video files. You can also replace <code>&lt;img&gt;</code> with <code>&lt;video controls&gt;</code> to embed videos.</p>
+</body>
+</html>
